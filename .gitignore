@@ -1,0 +1,13 @@
+# 词典、词频表自己下载，不上传
+book/*
+!book/README.md
+
+# 个人配置、字幕、点词记录、学习记录
+config.json
+CLAUDE.local.md
+movie/
+inbox/
+state/
+
+__pycache__/
+*.pyc

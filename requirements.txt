@@ -1,0 +1,2 @@
+edge-tts            # 听卡朗读；不装就用 Windows 自带的英语语音
+readmdict==0.1.1    # 只有你自己有剑桥 mdx 词典时才需要

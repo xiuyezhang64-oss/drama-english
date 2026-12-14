@@ -1,0 +1,15 @@
+{
+  "voice": true,
+  "voice_name": "en-US-AvaNeural",
+  "listen_rate": -15,
+  "movie": {
+    "llplayer_dir": "C:\\Apps\\LLPlayer",
+    "video_dirs": [
+      "D:\\Videos\\Some Show S01"
+    ],
+    "en_stream": 4,
+    "zh_stream": 3,
+    "new_per_day": 5,
+    "popup_zh": true
+  }
+}

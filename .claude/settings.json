@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python tutor.py *)",
+      "PowerShell(python tutor.py *)",
+      "Bash(python tools/movie.py *)",
+      "PowerShell(python tools/movie.py *)",
+      "Bash(python tools/say_cards.py *)",
+      "PowerShell(python tools/say_cards.py *)"
+    ],
+    "deny": [
+      "Edit(/state/**)"
+    ]
+  },
+  "env": {
+    "PYTHONUTF8": "1"
+  }
+}
